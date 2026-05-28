@@ -122,12 +122,12 @@ export default function MenuPage() {
       {/* Header */}
       <header className="sticky top-0 z-40 bg-white border-b shadow-sm">
         <div className="container mx-auto px-4 py-4">
-          <div className="flex items-center justify-between">
+          <div className="flex flex-wrap items-center justify-between gap-4">
             <Link href="/" className="flex items-center gap-2">
               <ChefHat className="h-8 w-8 text-orange-500" />
               <span className="text-2xl font-bold text-gray-900">CloudKitchen</span>
             </Link>
-            <div className="flex items-center gap-4">
+            <div className="flex flex-wrap items-center gap-3">
               {user ? (
                 <>
                   {isAdmin && (
