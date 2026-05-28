@@ -244,7 +244,7 @@ export default function Home() {
     <div className="min-h-screen bg-gray-50">
       <header className="sticky top-0 z-50 border-b bg-white/90 backdrop-blur">
         <div className="container mx-auto px-4 py-4">
-          <nav className="flex items-center justify-between gap-4">
+          <nav className="flex flex-wrap items-center justify-between gap-4">
             <Link href="/" className="flex items-center gap-2">
               <ChefHat className="h-8 w-8 text-orange-500" />
               <span className="text-2xl font-bold text-gray-900">CloudKitchen</span>
@@ -423,7 +423,7 @@ export default function Home() {
           <div className="flex flex-wrap gap-4 text-sm text-gray-300">
             <Link href="/menu" className="hover:text-orange-400">Menu</Link>
             <Link href="/checkout" className="hover:text-orange-400">Checkout</Link>
-            <Link href="/auth/login" className="hover:text-orange-400">Admin Login</Link>
+            {/* <Link href="/auth/login" className="hover:text-orange-400">Admin Login</Link> */}
           </div>
         </div>
       </footer>
